@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14161a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="포카도감">
+  <meta property="og:url" content="https://kinphw.github.io/pokadogam-web/">
+  <title>포카도감</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --binder-bg: #14161a;
+      --binder-surface: #1c1f26;
+      --binder-surface-active: #252a35;
+      --binder-border: #2e3442;
+      --binder-gold: #e0b84c;
+      --text-primary: #f2f4f8;
+      --text-secondary: #9aa3b5;
+      --font: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      border-block-start: .25rem solid var(--binder-gold);
+      background: var(--binder-bg);
+      color: var(--text-primary);
+      font: 1rem/1.55 var(--font);
+    }
+    main {
+      width: min(100% - 2rem, 42rem);
+      margin-inline: auto;
+      padding-block: 1.25rem 3rem;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--binder-gold); outline-offset: 4px; }
+    .portal {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      gap: .6em;
+      color: var(--text-secondary);
+      font-size: .88rem;
+      text-decoration: none;
+    }
+    .portal:hover { color: var(--text-primary); }
+    header {
+      margin-block: 1.65rem 0;
+      padding-block: clamp(2rem, 7vw, 3.75rem);
+      border-block: 1px solid var(--binder-border);
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(3.15rem, 12vw, 6.25rem);
+      line-height: 1.05;
+      letter-spacing: -.075em;
+    }
+    .release {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: .7rem 1rem;
+      align-items: center;
+      padding: 1rem;
+      background: var(--binder-surface);
+      border: 1px solid var(--binder-border);
+      border-block-start: 0;
+    }
+    h2 { margin: 0; font-size: 1rem; }
+    .meta {
+      margin: .2rem 0 0;
+      color: var(--text-secondary);
+      font-size: .875rem;
+    }
+    .download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .75em;
+      min-height: 48px;
+      padding: .55rem .9rem;
+      border: 1px solid var(--binder-gold);
+      background: var(--binder-gold);
+      color: var(--binder-bg);
+      font-size: .9rem;
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .download:hover { background: var(--binder-surface-active); color: var(--text-primary); }
+    .requirement {
+      margin: .95rem 0 0;
+      color: var(--text-secondary);
+      font-size: .875rem;
+    }
+    @media (max-width: 29rem) {
+      .release { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="portal" href="https://kinphw.github.io/"><span aria-hidden="true">←</span> 박병 프로젝트 포탈</a>
+    <header><h1>포카도감</h1></header>
+    <section class="release" aria-labelledby="release-title">
+      <div>
+        <h2 id="release-title">1.0.0 테스트 빌드</h2>
+        <p class="meta">Android 8.0 이상</p>
+      </div>
+      <a class="download" href="https://github.com/kinphw/pokadogam-web/releases/download/v1.0.0-preview.1/pokadogam.apk">Android APK 받기 <span aria-hidden="true">↓</span></a>
+    </section>
+    <p class="requirement">앱에서 카드 도감을 보려면 연결 가능한 포카도감 서버가 필요합니다.</p>
+  </main>
+</body>
+</html>
